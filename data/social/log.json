@@ -556,5 +556,23 @@
     "dueAt": "2026-11-28T14:00:00.000Z"
    }
   }
+ },
+ "2026-11-29": {
+  "job": "receptionists-and-information-clerks",
+  "dueAt": "2026-11-29T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b0bfa0f7efd61abd32786e9",
+    "dueAt": "2026-11-29T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b0bfa0fb0c89c1e601ae225",
+    "dueAt": "2026-11-29T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b0bfa0fd3271b9fa20c52f9",
+    "dueAt": "2026-11-29T14:00:00.000Z"
+   }
+  }
  }
 }
