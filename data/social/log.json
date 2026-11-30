@@ -574,5 +574,23 @@
     "dueAt": "2026-11-29T14:00:00.000Z"
    }
   }
+ },
+ "2026-11-30": {
+  "job": "customs-and-border-protection-officers",
+  "dueAt": "2026-11-30T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b0d5d7e542cb601e71c960a",
+    "dueAt": "2026-11-30T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b0d5d7e5eb6485c3ebfef80",
+    "dueAt": "2026-11-30T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b0d5d7e6192a8b7461dd217",
+    "dueAt": "2026-11-30T14:00:00.000Z"
+   }
+  }
  }
 }
