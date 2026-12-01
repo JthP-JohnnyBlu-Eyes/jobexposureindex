@@ -592,5 +592,23 @@
     "dueAt": "2026-11-30T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-01": {
+  "job": "industrial-machinery-mechanics",
+  "dueAt": "2026-12-01T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b0e433048bc0a8b6ed8ae52",
+    "dueAt": "2026-12-01T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b0e4330d9c179bf354d7f37",
+    "dueAt": "2026-12-01T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b0e43300da1630b29bd6b98",
+    "dueAt": "2026-12-01T14:00:00.000Z"
+   }
+  }
  }
 }
