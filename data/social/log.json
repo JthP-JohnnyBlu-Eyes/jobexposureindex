@@ -646,5 +646,23 @@
     "dueAt": "2026-12-03T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-04": {
+  "job": "gambling-dealers",
+  "dueAt": "2026-12-04T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b122daebc85def9b1a1256e",
+    "dueAt": "2026-12-04T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b122dae87adb08dd0bb6a2c",
+    "dueAt": "2026-12-04T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b122daf87adb08dd0bb6a77",
+    "dueAt": "2026-12-04T14:00:00.000Z"
+   }
+  }
  }
 }
