@@ -664,5 +664,23 @@
     "dueAt": "2026-12-04T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-05": {
+  "job": "preschool-teachers-except-special-education",
+  "dueAt": "2026-12-05T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b13e794e0bb41a28e52ef05",
+    "dueAt": "2026-12-05T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b13e794d04dd1d045f4753d",
+    "dueAt": "2026-12-05T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b13e79400e63a4a5235b8ae",
+    "dueAt": "2026-12-05T14:00:00.000Z"
+   }
+  }
  }
 }
