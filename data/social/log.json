@@ -700,5 +700,23 @@
     "dueAt": "2026-12-06T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-07": {
+  "job": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "dueAt": "2026-12-07T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b16967e0215682ff0b72187",
+    "dueAt": "2026-12-07T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b16967e7efd394917f75c4f",
+    "dueAt": "2026-12-07T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b16967f0215682ff0b721f8",
+    "dueAt": "2026-12-07T14:00:00.000Z"
+   }
+  }
  }
 }
