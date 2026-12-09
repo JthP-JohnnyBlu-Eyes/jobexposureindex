@@ -736,5 +736,23 @@
     "dueAt": "2026-12-08T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-09": {
+  "job": "veterinary-technologists-and-technicians",
+  "dueAt": "2026-12-09T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b189a35a02a31f15ad1ef14",
+    "dueAt": "2026-12-09T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b189a35b49ffbcc705c9a68",
+    "dueAt": "2026-12-09T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b189a35545de4391396d507",
+    "dueAt": "2026-12-09T14:00:00.000Z"
+   }
+  }
  }
 }
