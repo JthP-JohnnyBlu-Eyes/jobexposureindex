@@ -790,5 +790,23 @@
     "dueAt": "2026-12-11T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-12": {
+  "job": "tax-preparers",
+  "dueAt": "2026-12-12T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b1cbbd2f30f22d706a2afff",
+    "dueAt": "2026-12-12T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b1cbbd2669944ad5faf5384",
+    "dueAt": "2026-12-12T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b1cbbd2eb81417f37e84ecf",
+    "dueAt": "2026-12-12T14:00:00.000Z"
+   }
+  }
  }
 }
