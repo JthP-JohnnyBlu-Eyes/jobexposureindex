@@ -808,5 +808,23 @@
     "dueAt": "2026-12-12T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-13": {
+  "job": "eligibility-interviewers-government-programs",
+  "dueAt": "2026-12-13T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b1dfb7d74fb13340926bcaa",
+    "dueAt": "2026-12-13T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b1dfb7e4e5641fbcc95a202",
+    "dueAt": "2026-12-13T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b1dfb7ecc218f1d977aac7d",
+    "dueAt": "2026-12-13T14:00:00.000Z"
+   }
+  }
  }
 }
