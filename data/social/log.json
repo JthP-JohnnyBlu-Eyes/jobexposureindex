@@ -844,5 +844,23 @@
     "dueAt": "2026-12-14T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-15": {
+  "job": "meeting-convention-and-event-planners",
+  "dueAt": "2026-12-15T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2096f5ac21d036a8cd5313",
+    "dueAt": "2026-12-15T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2096f58f61f5c2da450782",
+    "dueAt": "2026-12-15T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2096f5de170f7913c05fba",
+    "dueAt": "2026-12-15T14:00:00.000Z"
+   }
+  }
  }
 }
