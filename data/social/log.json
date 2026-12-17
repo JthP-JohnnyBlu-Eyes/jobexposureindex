@@ -880,5 +880,23 @@
     "dueAt": "2026-12-16T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-17": {
+  "job": "social-and-human-service-assistants",
+  "dueAt": "2026-12-17T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b239ad73e7e970c1427fa44",
+    "dueAt": "2026-12-17T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b239ad844c24e454019e476",
+    "dueAt": "2026-12-17T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b239ad8c4459fce7ecd25e4",
+    "dueAt": "2026-12-17T14:00:00.000Z"
+   }
+  }
  }
 }
