@@ -916,5 +916,23 @@
     "dueAt": "2026-12-18T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-19": {
+  "job": "pharmacists",
+  "dueAt": "2026-12-19T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2635beb69b913abbae024e",
+    "dueAt": "2026-12-19T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2635bed0c4ec9f2a45a9ad",
+    "dueAt": "2026-12-19T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2635bed0c4ec9f2a45a9ae",
+    "dueAt": "2026-12-19T14:00:00.000Z"
+   }
+  }
  }
 }
