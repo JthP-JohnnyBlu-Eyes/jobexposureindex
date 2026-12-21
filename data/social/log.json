@@ -952,5 +952,23 @@
     "dueAt": "2026-12-20T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-21": {
+  "job": "control-and-valve-installers-and-repairers-except-mechanical-door",
+  "dueAt": "2026-12-21T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b28e6b182eed0c95ffccee9",
+    "dueAt": "2026-12-21T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b28e6b1a4df03cada68f1e1",
+    "dueAt": "2026-12-21T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b28e6b27a0966409e061b52",
+    "dueAt": "2026-12-21T14:00:00.000Z"
+   }
+  }
  }
 }
