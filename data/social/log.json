@@ -970,5 +970,23 @@
     "dueAt": "2026-12-21T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-22": {
+  "job": "teaching-assistants-special-education",
+  "dueAt": "2026-12-22T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2a381f83d86b2a4aec7862",
+    "dueAt": "2026-12-22T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2a3820ab866dbb53eab9e2",
+    "dueAt": "2026-12-22T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2a38202d3c6270e2ba20b2",
+    "dueAt": "2026-12-22T14:00:00.000Z"
+   }
+  }
  }
 }
