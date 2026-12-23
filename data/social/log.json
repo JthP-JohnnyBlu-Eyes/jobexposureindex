@@ -988,5 +988,23 @@
     "dueAt": "2026-12-22T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-23": {
+  "job": "interior-designers",
+  "dueAt": "2026-12-23T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2b88bcb205fc5c2e2d22e7",
+    "dueAt": "2026-12-23T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2b88bc97ccd0c07edf5c50",
+    "dueAt": "2026-12-23T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2b88bcb205fc5c2e2d22e8",
+    "dueAt": "2026-12-23T14:00:00.000Z"
+   }
+  }
  }
 }
