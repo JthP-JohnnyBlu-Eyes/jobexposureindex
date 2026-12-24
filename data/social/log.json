@@ -1006,5 +1006,23 @@
     "dueAt": "2026-12-23T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-24": {
+  "job": "supply-chain-managers",
+  "dueAt": "2026-12-24T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2cda792880381f1944f76f",
+    "dueAt": "2026-12-24T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2cda79b187c1e57cabc15e",
+    "dueAt": "2026-12-24T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2cda79a67e7d5caa7eb38e",
+    "dueAt": "2026-12-24T14:00:00.000Z"
+   }
+  }
  }
 }
