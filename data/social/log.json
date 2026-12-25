@@ -1024,5 +1024,23 @@
     "dueAt": "2026-12-24T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-25": {
+  "job": "executive-secretaries-and-executive-administrative-assistants",
+  "dueAt": "2026-12-25T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b2e2ed2b153ef714d1750f0",
+    "dueAt": "2026-12-25T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b2e2ed220526577bb44e6c9",
+    "dueAt": "2026-12-25T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b2e2ed26a8dfd2bf7b2fd0a",
+    "dueAt": "2026-12-25T14:00:00.000Z"
+   }
+  }
  }
 }
