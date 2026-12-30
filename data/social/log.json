@@ -1114,5 +1114,23 @@
     "dueAt": "2026-12-29T14:00:00.000Z"
    }
   }
+ },
+ "2026-12-30": {
+  "job": "broadcast-announcers-and-radio-disc-jockeys",
+  "dueAt": "2026-12-30T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b34cb29816c717eb7902e24",
+    "dueAt": "2026-12-30T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b34cb29929979eff7b2dd95",
+    "dueAt": "2026-12-30T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b34cb29f825697b22af7379",
+    "dueAt": "2026-12-30T14:00:00.000Z"
+   }
+  }
  }
 }
