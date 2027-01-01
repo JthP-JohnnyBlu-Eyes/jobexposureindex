@@ -1150,5 +1150,23 @@
     "dueAt": "2026-12-31T14:00:00.000Z"
    }
   }
+ },
+ "2027-01-01": {
+  "job": "telecommunications-engineering-specialists",
+  "dueAt": "2027-01-01T14:00:00.000Z",
+  "results": {
+   "twitter": {
+    "id": "6b3773e67dc5efb2732452ca",
+    "dueAt": "2027-01-01T14:00:00.000Z"
+   },
+   "bluesky": {
+    "id": "6b3773e61ce30ac4b7f0ffae",
+    "dueAt": "2027-01-01T14:00:00.000Z"
+   },
+   "linkedin": {
+    "id": "6b3773e67dc5efb2732452cb",
+    "dueAt": "2027-01-01T14:00:00.000Z"
+   }
+  }
  }
 }
